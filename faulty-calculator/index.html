@@ -1,0 +1,42 @@
+<html>
+
+<body>
+    <script>
+        // Faulty Calculator - JavaScript Practice
+        // This program gives wrong calculation intentionally in ~10% cases
+        // Created only for learning JS conditions and logic
+        let rand = Math.random();
+        console.log(rand);
+
+        let a = Number(prompt("Enter number 1: "));
+        let b = prompt("Enter Operation: ");
+        let c = Number(prompt("Enter number 2: "));
+        let result;
+
+        if (rand > 0.1) {
+            if (b == '+') {
+                result = a + c;
+            } else if (b == '-') {
+                result = a - c;
+            } else if (b == '*') {
+                result = a * c;
+            } else if (b == '/') {
+                result = a / c;
+            }
+        } else {
+            if (b == '+') {
+                result = a - c;
+            } else if (b == '-') {
+                result = a * c;
+            } else if (b == '*') {
+                result = a / c;
+            } else if (b == '/') {
+                result = a + c;
+            }
+        }
+
+        console.log(result);
+    </script>
+</body>
+
+</html>
